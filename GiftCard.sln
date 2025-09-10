@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35325.158
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GiftCard", "GiftCard\GiftCard.csproj", "{DA57EA6F-9584-460A-BC39-3431F7F9A5FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DA57EA6F-9584-460A-BC39-3431F7F9A5FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA57EA6F-9584-460A-BC39-3431F7F9A5FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA57EA6F-9584-460A-BC39-3431F7F9A5FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA57EA6F-9584-460A-BC39-3431F7F9A5FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {94FF4DDF-ACC3-489F-A896-5E474DED258C}
+	EndGlobalSection
+EndGlobal
